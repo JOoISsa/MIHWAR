@@ -1,0 +1,27 @@
+{
+  "name": "موسوعة 3000 قانون فيزياء وكيمياء",
+  "short_name": "موسوعة القوانين",
+  "description": "موسوعة القوانين وحل المسائل والمعادلات، مع قوانين المحركات الكهربائية.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
